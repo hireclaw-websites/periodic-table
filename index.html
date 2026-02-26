@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Periodic Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Interactive Periodic Table</h1>
+            <div class="controls">
+                <input type="text" id="searchInput" placeholder="Search elements...">
+                <select id="filterSelect">
+                    <option value="all">All Elements</option>
+                    <option value="alkali-metal">Alkali Metals</option>
+                    <option value="alkaline-earth">Alkaline Earth Metals</option>
+                    <option value="transition-metal">Transition Metals</option>
+                    <option value="post-transition">Post-Transition Metals</option>
+                    <option value="metalloid">Metalloids</option>
+                    <option value="nonmetal">Nonmetals</option>
+                    <option value="halogen">Halogens</option>
+                    <option value="noble-gas">Noble Gases</option>
+                    <option value="lanthanide">Lanthanides</option>
+                    <option value="actinide">Actinides</option>
+                </select>
+            </div>
+        </header>
+
+        <div class="legend">
+            <div class="legend-item"><span class="legend-color alkali-metal"></span> Alkali Metal</div>
+            <div class="legend-item"><span class="legend-color alkaline-earth"></span> Alkaline Earth</div>
+            <div class="legend-item"><span class="legend-color transition-metal"></span> Transition Metal</div>
+            <div class="legend-item"><span class="legend-color post-transition"></span> Post-Transition</div>
+            <div class="legend-item"><span class="legend-color metalloid"></span> Metalloid</div>
+            <div class="legend-item"><span class="legend-color nonmetal"></span> Nonmetal</div>
+            <div class="legend-item"><span class="legend-color halogen"></span> Halogen</div>
+            <div class="legend-item"><span class="legend-color noble-gas"></span> Noble Gas</div>
+            <div class="legend-item"><span class="legend-color lanthanide"></span> Lanthanide</div>
+            <div class="legend-item"><span class="legend-color actinide"></span> Actinide</div>
+        </div>
+
+        <div id="periodicTable" class="periodic-table"></div>
+
+        <div id="elementModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
